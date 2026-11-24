@@ -1,0 +1,60 @@
+# --- python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+env/
+venv/
+ENV/
+.venv/
+
+# --- data corpus: never upload (images / annotations / caches) ---
+data/images/*
+data/json/*
+data/csv/*
+data/annotations/*
+data/cache/*
+data/reports/*
+data/random_selection.json
+!data/images/.gitkeep
+!data/json/.gitkeep
+!data/csv/.gitkeep
+!data/annotations/.gitkeep
+
+# --- model weights & caches (regenerable, large) ---
+models/
+*.pth
+*.pkl
+*.h5
+*.pb
+*.npz
+*.joblib
+
+# --- logs ---
+logs/
+*.log
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- local backups & scratch ---
+*_backup*/
+*backup_*/
+*_trash*/
+*.tmp
+*.temp
+*.bak
+
+# --- local workspace & test sandboxes ---
+.workbuddy/
+_sbx_*/
+
+# --- dataset metadata files (belong to Zenodo release, not code) ---
+data/*.json

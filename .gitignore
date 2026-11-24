@@ -1,0 +1,55 @@
+# --- editor / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- local workspace, backups, scratch ---
+.STM_classification_stats.ref/
+.workbuddy/
+_sbx_*/
+*_backup*/
+*_trash*/
+*.bak
+*.tmp
+
+# --- python ---
+__pycache__/
+*.py[cod]
+*.so
+env/
+venv/
+.venv/
+
+# --- generated pipeline output ---
+output/
+figures/
+
+# --- experiment log (not for public release) ---
+experimental record(optional)/
+
+# --- dataset corpus & weights live in the Zenodo release, not the repo ---
+STM Annotation_sys/data/images/*
+STM Annotation_sys/data/json/*
+STM Annotation_sys/data/csv/*
+STM Annotation_sys/data/annotations/*
+STM Annotation_sys/data/cache/*
+STM Annotation_sys/data/reports/*
+STM Annotation_sys/data/random_selection.json
+STM Annotation_sys/data/*.json
+!STM Annotation_sys/data/images/.gitkeep
+!STM Annotation_sys/data/json/.gitkeep
+!STM Annotation_sys/data/csv/.gitkeep
+!STM Annotation_sys/data/annotations/.gitkeep
+STM Annotation_sys/models/
+STM Annotation_sys/logs/
+STM Annotation_sys/*_backup*/
+STM Annotation_sys/*_trash*/
+*.pth
+*.pkl
+*.h5
+*.pb
+*.npz
+*.joblib
+*.log
