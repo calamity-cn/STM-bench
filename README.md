@@ -125,7 +125,7 @@ See [`STM Annotation_sys/readme.md`](STM%20Annotation_sys/readme.md) for the com
 
 ## Data Availability
 
-The annotated corpus (PNG images, annotation records, CSV scan-line arrays and metadata) is archived on Zenodo: **DOI: 10.5281/zenodo.XXXXXXX** *(to be filled upon publication)*.
+The annotated corpus (PNG images, annotation records, CSV scan-line arrays and metadata) is archived on Science DB: **https://doi.org/10.57760/sciencedb.01bl3** and Hugging Face **https://huggingface.co/datasets/calamity-CN/STM-bench**.
 
 ## License
 
